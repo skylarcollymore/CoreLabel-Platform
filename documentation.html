@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation | CoreLabel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .doc-layout {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 2rem;
+            padding: 3rem 10%;
+        }
+        .doc-sidebar {
+            border-right: 1px solid var(--border);
+            padding-right: 2rem;
+        }
+        .doc-sidebar a {
+            display: block;
+            margin-bottom: 1rem;
+            text-decoration: none;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+        .doc-sidebar a:hover {
+            color: var(--primary);
+        }
+        .doc-content h2 {
+            margin-bottom: 1rem;
+        }
+        .doc-content p {
+            margin-bottom: 1rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><i class="fa-solid fa-layer-group"></i> CoreLabel</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Product</a></li>
+                <li><a href="workspace.html">Workspace</a></li>
+                <li><a href="analytics.html">Reporting</a></li>
+                <li><a href="documentation.html" class="active">Docs</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <h1>CoreLabel Documentation</h1>
+        <p>Your complete guide to mastering the annotation workflow.</p>
+    </header>
+
+    <div class="doc-layout">
+        
+        <aside class="doc-sidebar">
+            <a href="#">Getting Started</a>
+            <a href="#">Workspace Overview</a>
+            <a href="#">Labels & Shortcuts</a>
+            <a href="#">Data Integrations</a>
+            <a href="#">Exporting Results</a>
+            <a href="#">Troubleshooting</a>
+        </aside>
+
+        <main class="doc-content">
+            <h2>Getting Started</h2>
+            <p>CoreLabel is a human-in-the-loop training data platform designed for accuracy, speed, and cloud-native scale.</p>
+
+            <h2>Workspace</h2>
+            <p>The workspace provides a real-time annotation interface with support for keyboard shortcuts, scoring, and batch progress indicators.</p>
+
+            <h2>Integrations</h2>
+            <p>We support Python SDK, AWS S3, and GitHub workflows. More integrations coming soon.</p>
+        </main>
+
+    </div>
+
+    <footer class="site-footer"></footer>
+</body>
+</html>

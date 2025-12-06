@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features | CoreLabel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Page-specific layout for Features */
+        .page-hero {
+            text-align: center;
+            padding: 5rem 1rem;
+            background: var(--bg-gray);
+        }
+
+        .page-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .section {
+            padding: 4rem 10%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-box {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            transition: 0.3s ease;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .about-section {
+            max-width: 800px;
+            margin: 0 auto 4rem auto;
+            padding: 0 10%;
+        }
+
+        .about-section h2 {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><i class="fa-solid fa-layer-group"></i> CoreLabel</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Product</a></li>
+                <li><a href="workspace.html">Workspace</a></li>
+                <li><a href="analytics.html">Reporting</a></li>
+                <li><a href="features.html" class="active">Features</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <h1>Powerful Tools for <br><span class="text-gradient">Data Perfection</span></h1>
+        <p>Everything you need to manage datasets at scale.</p>
+    </header>
+
+    <section id="core-features" class="section">
+        <div class="grid-3">
+            <div class="feature-box">
+                <i class="fa-solid fa-bolt feature-icon"></i>
+                <h3>Zero Latency</h3>
+                <p>Our distributed edge network ensures your data loads instantly, no matter where your team is located.</p>
+            </div>
+            <div class="feature-box">
+                <i class="fa-solid fa-shield-halved feature-icon"></i>
+                <h3>Bank-Grade Security</h3>
+                <p>SOC2 Type II compliant. Your data is encrypted at rest and in transit.</p>
+            </div>
+            <div class="feature-box">
+                <i class="fa-solid fa-users feature-icon"></i>
+                <h3>Team Collaboration</h3>
+                <p>Real-time multiplayer mode allows multiple annotators to work on the same batch.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="integrations" class="section" style="background: var(--bg-gray);">
+        <h2 style="text-align: center; margin-bottom: 2rem;">Seamless Integrations</h2>
+        <div class="grid-3">
+            <div class="feature-box">
+                <h3><i class="fa-brands fa-python"></i> Python SDK</h3>
+                <p>Push and pull data directly from your Jupyter Notebooks.</p>
+            </div>
+            <div class="feature-box">
+                <h3><i class="fa-brands fa-aws"></i> AWS S3</h3>
+                <p>Connect your buckets for automatic data ingestion.</p>
+            </div>
+            <div class="feature-box">
+                <h3><i class="fa-brands fa-github"></i> GitHub</h3>
+                <p>Trigger labeling jobs from your CI/CD pipeline.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="enterprise" class="section">
+        <div class="feature-box" style="text-align: center; background: #1e293b; color: #ffffff;">
+            <h2>Enterprise Plan</h2>
+            <p style="color: #94a3b8; margin: 1rem 0;">For organizations with 1M+ data points.</p>
+            <button class="btn primary-btn">Contact Sales</button>
+        </div>
+    </section>
+
+    <div id="contact" class="about-section">
+        <h2>Contact Us</h2>
+        <p>Have questions about our enterprise solutions? Reach out below.</p>
+        
+        <form id="contact-form" class="contact-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Jane Doe" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Work Email</label>
+                <input type="email" id="email" placeholder="jane@company.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="How can we help?" required></textarea>
+            </div>
+
+            <button type="submit" class="btn primary-btn" id="submit-btn">
+                Send Message
+            </button>
+        </form>
+    </div>
+
+    <!-- Toasts for contact form feedback -->
+    <div id="toast-container"></div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="logo muted"><i class="fa-solid fa-layer-group"></i> CoreLabel</div>
+                <p>The standard for data labeling efficacy.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Product</h4>
+                <a href="#core-features">Features</a>
+                <a href="#integrations">Integrations</a>
+                <a href="#enterprise">Enterprise</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="about.html#story">About Us</a>
+                <a href="about.html#careers">Careers</a>
+                <a href="about.html#blog">Blog</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="legal.html#privacy">Privacy Policy</a>
+                <a href="legal.html#terms">Terms of Service</a>
+                <a href="legal.html#security">Security</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CoreLabel Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

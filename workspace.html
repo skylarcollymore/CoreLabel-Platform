@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workspace | CoreLabel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray">
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><i class="fa-solid fa-layer-group"></i> CoreLabel</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Product</a></li>
+                <li><a href="workspace.html" class="active">Workspace</a></li>
+                <li><a href="analytics.html">Reporting</a></li>
+                <li><a href="documentation.html">Docs</a></li>
+            </ul>
+            <div class="nav-actions">
+                <span class="xp-badge">Level <span id="lvl-display">1</span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="workspace-container">
+        <aside class="sidebar">
+            <a href="workspace.html" class="sidebar-item active">
+                <i class="fa-solid fa-inbox"></i> Queue
+            </a>
+            <a href="history.html" class="sidebar-item">
+                <i class="fa-solid fa-clock-rotate-left"></i> History
+            </a>
+            <a href="settings.html" class="sidebar-item">
+                <i class="fa-solid fa-gear"></i> Settings
+            </a>
+            
+            <div class="timer-widget">
+                <small>SESSION TIME</small>
+                <h3 id="timer">00:00</h3>
+            </div>
+        </aside>
+
+        <main class="main-tool">
+            <div class="tool-header">
+                <div>
+                    <h2>Sentiment Classification</h2>
+                    <span class="id-badge">TASK-ID: <span id="task-id">8829</span></span>
+                </div>
+                <div class="progress-indicator">
+                    <span>Batch Progress</span>
+                    <div class="progress-bar"><div class="fill" style="width: 45%"></div></div>
+                </div>
+            </div>
+
+            <div class="data-card">
+                <p class="label-instruction">Please read the text below and assign a label.</p>
+                <blockquote id="data-text">
+                    Initializing data stream...
+                </blockquote>
+            </div>
+
+            <div class="action-bar">
+                <button class="choice-btn negative" onclick="submitWork('Negative')">
+                    <span class="shortcut">1</span> Negative
+                </button>
+                <button class="choice-btn neutral" onclick="submitWork('Neutral')">
+                    <span class="shortcut">2</span> Neutral
+                </button>
+                <button class="choice-btn positive" onclick="submitWork('Positive')">
+                    <span class="shortcut">3</span> Positive
+                </button>
+            </div>
+            
+            <p class="muted-text">Keyboard shortcuts enabled. Press keys 1–3 to label.</p>
+        </main>
+    </div>
+
+    <div id="toast-container"></div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="logo muted"><i class="fa-solid fa-layer-group"></i> CoreLabel</div>
+                <p>The standard for data labeling efficacy.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Product</h4>
+                <a href="features.html#core-features">Features</a>
+                <a href="features.html#integrations">Integrations</a>
+                <a href="enterprise.html">Enterprise</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="about.html#story">About Us</a>
+                <a href="about.html#careers">Careers</a>
+                <a href="about.html#blog">Blog</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="legal.html#privacy">Privacy Policy</a>
+                <a href="legal.html#terms">Terms of Service</a>
+                <a href="legal.html#security">Security</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CoreLabel Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

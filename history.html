@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History | CoreLabel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray">
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><i class="fa-solid fa-layer-group"></i> CoreLabel</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Product</a></li>
+                <li><a href="workspace.html">Workspace</a></li>
+                <li><a href="analytics.html">Reporting</a></li>
+                <li><a href="documentation.html">Docs</a></li>
+            </ul>
+            <div class="nav-actions">
+                <span class="xp-badge">Level <span id="lvl-display">1</span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="workspace-container">
+        <aside class="sidebar">
+            <a href="workspace.html" class="sidebar-item">
+                <i class="fa-solid fa-inbox"></i> Queue
+            </a>
+            <a href="history.html" class="sidebar-item active">
+                <i class="fa-solid fa-clock-rotate-left"></i> History
+            </a>
+            <a href="settings.html" class="sidebar-item">
+                <i class="fa-solid fa-gear"></i> Settings
+            </a>
+        </aside>
+
+        <main class="main-tool" style="align-items:flex-start; justify-content:flex-start;">
+            <div class="tool-header">
+                <div>
+                    <h2>Recent Activity</h2>
+                    <span class="id-badge">Last 20 labeled tasks</span>
+                </div>
+            </div>
+
+            <div class="table-wrapper" style="width:100%;">
+                <div class="table-header">
+                    <h3>History</h3>
+                    <button class="text-btn" onclick="clearData()">Clear All</button>
+                </div>
+                <table class="pro-table">
+                    <thead>
+                        <tr>
+                            <th>Timestamp</th>
+                            <th>Task ID</th>
+                            <th>Snippet</th>
+                            <th>Label</th>
+                        </tr>
+                    </thead>
+                    <tbody id="history-body">
+                        <!-- Filled by script.js -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <div id="toast-container"></div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 CoreLabel Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

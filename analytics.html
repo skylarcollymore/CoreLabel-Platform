@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics | CoreLabel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray">
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><i class="fa-solid fa-layer-group"></i> CoreLabel</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Product</a></li>
+                <li><a href="workspace.html">Workspace</a></li>
+                <li><a href="analytics.html" class="active">Reporting</a></li>
+                <li><a href="features.html">Features</a></li>
+            </ul>
+            <div class="nav-actions">
+                <span class="xp-badge">Level <span id="lvl-display">1</span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="report-container">
+        <div class="report-header">
+            <div>
+                <h1>Data Performance</h1>
+                <p>Real-time insights into labeling throughput and quality.</p>
+            </div>
+            <button class="btn primary-btn" onclick="exportToCSV()">
+                <i class="fa-solid fa-download"></i> Export CSV
+            </button>
+        </div>
+
+        <div class="metrics-row">
+            <div class="metric-card">
+                <h3>Total Labels</h3>
+                <h1 id="total-tasks">0</h1>
+            </div>
+            <div class="metric-card">
+                <h3>Quality Score</h3>
+                <h1>99.2%</h1>
+            </div>
+            <div class="metric-card">
+                <h3>Avg Time/Task</h3>
+                <h1>4.2s</h1>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <div class="table-header">
+                <h3>Audit Log</h3>
+                <button class="text-btn" onclick="clearData()">Clear History</button>
+            </div>
+            <table class="pro-table">
+                <thead>
+                    <tr>
+                        <th>Timestamp</th>
+                        <th>Task ID</th>
+                        <th>Snippet</th>
+                        <th>Label</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="logo muted"><i class="fa-solid fa-layer-group"></i> CoreLabel</div>
+                <p>The standard for data labeling efficacy.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Product</h4>
+                <a href="features.html#core-features">Features</a>
+                <a href="features.html#integrations">Integrations</a>
+                <a href="features.html#enterprise">Enterprise</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="about.html#story">About Us</a>
+                <a href="about.html#careers">Careers</a>
+                <a href="about.html#blog">Blog</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="legal.html#privacy">Privacy Policy</a>
+                <a href="legal.html#terms">Terms of Service</a>
+                <a href="legal.html#security">Security</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CoreLabel Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
